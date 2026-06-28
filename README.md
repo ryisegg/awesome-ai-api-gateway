@@ -18,6 +18,7 @@ An AI API gateway is a service that:
 |---|---|---|---|---|
 | [FlowBar AI](https://www.flowbarai.com) | 50+ (GPT, Claude, Gemini, DeepSeek, Qwen, GLM, Kimi, MiniMax, Llama) | WeChat, Alipay, USDT, PayPal | 20-30% cheaper on Chinese models | Silicon Valley |
 | [OpenRouter](https://openrouter.ai) | 300+ LLMs | Credit card, crypto | ~5% markup + 5.5% deposit fee | US |
+| [Tokens Forge](https://tokens-forge.com) | GPT, Claude, Gemini, routed models | Stripe, WeChat, USD/CNY wallets | Discounted routed prices; official credit available | US |
 | [AI/ML API](https://aimlapi.com) | 400+ (LLM + image + video + audio) | Credit card, crypto | Similar to OpenRouter | US |
 | [Portkey](https://portkey.ai) | 250+ models | Credit card | Free gateway, pay providers directly | US |
 | [LiteLLM](https://www.litellm.ai) | 100+ providers | Self-hosted (open source) | Free (self-host) | Self-hosted |
